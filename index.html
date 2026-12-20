@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Galera do Passinho — Unidos pela Dança · Avaré/SP</title>
+<meta name="description" content="Galera do Passinho de Avaré: flashback anos 80, 90 e 2000 com Michele Silveira Dias. Aulas gratuitas toda sexta, agenda, passinhos para treinar e área de gestão do grupo.">
+<meta name="theme-color" content="#0b0620">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#0b0620;--card:#160b33;--card2:#1d1145;--linha:#3b2a7a;--txt:#f2efff;--sub:#b9aee0;--roxo:#8b5cf6;--azul:#2563eb;--ciano:#22d3ee;--ouro:#ffc928;--verde:#39ff8c;--vermelho:#ff5c5c}
+body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#2a1470 0,transparent 60%),radial-gradient(700px 420px at -10% 30%,#0a2a6b 0,transparent 55%),var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:96px}
+svg{stroke:#22d3ee;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+header{display:flex;gap:12px;align-items:center;padding:16px 16px 8px;max-width:760px;margin:0 auto}
+header img{width:64px;height:64px;border-radius:18px;border:2px solid var(--ouro);box-shadow:0 0 18px #8b5cf688}
+header h1{margin:0;font-size:22px;letter-spacing:.5px;background:linear-gradient(90deg,var(--ouro),var(--ciano));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--sub);font-size:13px;margin:2px 0}
+.badge{display:inline-block;background:linear-gradient(90deg,var(--roxo),var(--azul));border:1px solid var(--ciano);color:#fff;font-size:11px;font-weight:800;padding:3px 10px;border-radius:99px;margin-top:4px}
+main{max-width:760px;margin:0 auto;padding:10px 14px}
+.card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--linha);border-radius:18px;padding:16px;margin:0 0 14px;box-shadow:0 6px 24px #00000055}
+.card h2{margin:0 0 8px;font-size:18px}
+.card h3{margin:14px 0 6px;font-size:15px}
+.hero{text-align:center;border-color:var(--ouro);background:radial-gradient(420px 200px at 50% 0,#3b1d8f 0,transparent 70%),linear-gradient(160deg,#22104f,#120832)}
+.hero .anos{font-size:13px;font-weight:900;letter-spacing:3px;color:var(--ciano)}
+.hero h2{font-size:26px;margin:6px 0;background:linear-gradient(90deg,var(--ouro),#fff,var(--ciano));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .unidos{font-size:17px;font-weight:800;color:var(--ouro)}
+.aviso{background:#2a1a05;border:1px solid var(--ouro);color:#ffe9a8;border-radius:14px;padding:12px 14px;font-size:13px;margin:0 0 14px}
+.aviso svg{stroke:var(--ouro);filter:drop-shadow(0 0 6px #ffc92888)}
+.btn{display:inline-flex;align-items:center;gap:8px;justify-content:center;background:linear-gradient(90deg,var(--roxo),var(--azul));color:#fff;border:1px solid var(--ciano);border-radius:14px;padding:12px 16px;font-weight:800;font-size:15px;cursor:pointer;text-decoration:none;box-shadow:0 0 14px #2563eb55}
+.btn svg{stroke:#fff}
+.btn.ouro{background:linear-gradient(90deg,#b8860b,var(--ouro));color:#241a00;border-color:#ffe9a8}
+.btn.ouro svg{stroke:#241a00}
+.btn.sec{background:#1d1145;color:var(--ciano)}
+.btn.sec svg{stroke:var(--ciano)}
+.btn.perigo{background:#3a0d16;color:#ffb3b3;border-color:var(--vermelho)}
+.btn.perigo svg{stroke:#ffb3b3}
+.btn.verde{background:linear-gradient(90deg,#0a6b3a,#12b76a);border-color:var(--verde)}
+.btn.bloco{display:flex;width:100%}
+.btn.pequeno{padding:8px 12px;font-size:13px;border-radius:11px}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+label{display:block;font-size:13px;font-weight:700;color:var(--sub);margin:12px 0 5px}
+input,select,textarea{width:100%;background:#0d0730;border:1px solid var(--linha);border-radius:12px;color:var(--txt);padding:12px;font-size:15px}
+textarea{min-height:76px}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.numero{background:#0d0730;border:1px solid var(--linha);border-radius:14px;padding:12px;text-align:center}
+.numero b{font-size:22px;display:block;color:var(--ciano)}
+.numero span{font-size:12px;color:var(--sub)}
+.item{background:#0d0730;border:1px solid var(--linha);border-radius:14px;padding:12px;margin:0 0 10px}
+.item b{font-size:15px}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;border:1px solid var(--ciano);color:var(--ciano);margin-left:6px;vertical-align:2px}
+.tag.exemplo{border-color:var(--ouro);color:var(--ouro)}
+.tag.pago{border-color:var(--verde);color:var(--verde)}
+.tag.pendente{border-color:var(--vermelho);color:#ffb3b3}
+.pos{color:var(--verde);font-weight:800}.neg{color:#ffb3b3;font-weight:800}
+nav{position:fixed;left:0;right:0;bottom:0;background:#0d0730ee;border-top:1px solid var(--linha);backdrop-filter:blur(8px);z-index:40}
+.tabs{display:grid;grid-template-columns:repeat(6,1fr);max-width:760px;margin:0 auto}
+.tab{background:none;border:0;color:var(--sub);padding:9px 2px 11px;font-size:11px;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px}
+.tab svg{width:23px;height:23px;stroke:var(--sub)}
+.tab.ativa{color:var(--ouro)}
+.tab.ativa svg{stroke:var(--ouro);filter:drop-shadow(0 0 6px #ffc928aa)}
+.subnav{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.subnav button{white-space:nowrap;background:#1d1145;border:1px solid var(--linha);color:var(--sub);border-radius:99px;padding:9px 14px;font-weight:800;font-size:13px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.subnav button svg{stroke:var(--sub)}
+.subnav button.ativa{background:linear-gradient(90deg,var(--roxo),var(--azul));color:#fff;border-color:var(--ciano)}
+.subnav button.ativa svg{stroke:#fff}
+#toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:#160b33;border:1px solid var(--ciano);color:#e6fbff;padding:12px 18px;border-radius:14px;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:92vw;text-align:center}
+#toast.mostra{opacity:1;transform:translateX(-50%) translateY(0)}
+.oculto{display:none}
+.disco{font-size:44px;line-height:1}
+.rodape{text-align:center;color:var(--sub);font-size:12px;padding:6px 16px 18px}
+</style>
+</head>
+<body>
+<header>
+<img src="assets/icon-192.png" alt="Galera do Passinho">
+<div>
+<h1>GALERA DO PASSINHO</h1>
+<p class="sub">Unidos pela Dança · Flashback Avaré/SP</p>
+<span class="badge">Amostra do aplicativo</span>
+</div>
+</header>
+<main id="app"><div class="card"><p class="sub">Carregando a pista de dança…</p></div></main>
+<nav><div class="tabs" id="tabs"></div></nav>
+<div id="toast"></div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const CHAVE="galera-do-passinho-v1";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=v=>{const n=parseFloat(String(v??"").replace(/\./g,"").replace(",","."));return isNaN(n)?0:n};
+const moeda=v=>"R$ "+Number(v||0).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const hoje=()=>new Date().toISOString().slice(0,10);
+const fmtData=d=>{if(!d)return"";const[a,m,dd]=d.split("-");return dd+"/"+m+"/"+a};
+const uid=()=>Math.random().toString(36).slice(2,10);
+function proximaSexta(){const d=new Date();d.setHours(19,0,0,0);let add=(5-d.getDay()+7)%7;if(add===0&&new Date()>new Date(d.getTime()+90*60000))add=7;d.setDate(d.getDate()+add);return d}
+const DIAS=["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+
+const ICONES={
+casa:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+musica:'<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+disco:'<circle cx="12" cy="13" r="8"/><path d="M12 5V2M4.5 9h15M5.5 17h13M9 5.8C7.5 9 7.5 17 9 20.2M15 5.8c1.5 3.2 1.5 11.2 0 14.4"/>',
+tenis:'<path d="M3 16c4 0 6-1 8-3l2-2 3 3c2 1 5 1 5 3v1H3z"/><path d="M3 20h18M12 12l2 2M14.5 9.5l2 2"/>',
+danca:'<circle cx="14" cy="4" r="2"/><path d="M13 8l-3 4 3 3 1 6M10 12l-4 2M13 8l4-2 3 2M13 15l-4 3-1 4"/>',
+calendario:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+pessoas:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5 6.5-5s5.7 1.5 6.5 5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 15.2c2.8.2 4.8 1.7 5.5 4.8"/>',
+gestao:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',
+carteira:'<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 15h2"/>',
+ajustes:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/>',
+baixar:'<path d="M12 3v12M6 10l6 6 6-6M4 21h16"/>',
+check:'<path d="M4 12.5l5 5L20 6.5"/>',
+mais:'<path d="M12 5v14M5 12h14"/>',
+lixo:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/>',
+lapis:'<path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19z"/><path d="M14.5 6.5l3 3"/>',
+pin:'<path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+relogio:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+estrela:'<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7 6.6 19.6l1.1-6L3.2 9.4l6.1-.8z"/>',
+escudo:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
+trofeu:'<path d="M7 4h10v5a5 5 0 01-10 0z"/><path d="M7 5H4a3 3 0 003 4M17 5h3a3 3 0 01-3 4M12 14v3M8 21h8M10 17h4l.5 4h-5z"/>',
+recado:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12.5h5"/>',
+camera:'<rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/>',
+whats:'<path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3z"/><path d="M9 9.5c.5 2.5 3 5 5.5 5.5l1-1.5 2.5 1c-.3 1.5-1.5 2.5-3 2.3C10.5 16.3 7.7 13.5 7.2 9c-.2-1.5.8-2.7 2.3-3l1 2.5z"/>',
+coracao:'<path d="M12 20.5S3.5 15 3.5 9.3A4.6 4.6 0 0112 6a4.6 4.6 0 018.5 3.3c0 5.7-8.5 11.2-8.5 11.2z"/>',
+lista:'<path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6l1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/>',
+relatorio:'<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13v4M12.5 10v7M16 15v2"/>',
+instagram:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/>'
+};
+const CORES={casa:"#22d3ee",musica:"#ffc928",disco:"#c4b5fd",tenis:"#39ff8c",danca:"#ffc928",calendario:"#22d3ee",pessoas:"#8b5cf6",gestao:"#39ff8c",carteira:"#ffc928",ajustes:"#22d3ee",baixar:"#ffc928",check:"#39ff8c",mais:"#22d3ee",lixo:"#ff8a8a",lapis:"#22d3ee",pin:"#ff8a8a",relogio:"#ffc928",estrela:"#ffc928",escudo:"#ffc928",trofeu:"#ffc928",recado:"#22d3ee",camera:"#c4b5fd",whats:"#39ff8c",coracao:"#ff8a8a",lista:"#22d3ee",relatorio:"#8b5cf6",instagram:"#c4b5fd"};
+function ico(n,tam){return '<svg width="'+(tam||20)+'" height="'+(tam||20)+'" viewBox="0 0 24 24" style="stroke:'+(CORES[n]||"#22d3ee")+'">'+(ICONES[n]||ICONES.musica)+'</svg>'}
+
+function exemplos(){
+ const hojeStr=hoje(),mes=hojeStr.slice(0,7);
+ return {
+  alunos:[
+   {id:"ex1",nome:"Maria Exemplo",whats:"",nivel:"Fácil",bairro:"Centro",obs:"Registro de exemplo",exemplo:true},
+   {id:"ex2",nome:"João Exemplo",whats:"",nivel:"Intermediário",bairro:"Jardim Tropical",obs:"Registro de exemplo",exemplo:true},
+   {id:"ex3",nome:"Ana Exemplo",whats:"",nivel:"Difícil",bairro:"Santa Elizabeth",obs:"Registro de exemplo",exemplo:true}
+  ],
+  presencas:[{id:"exp1",data:hojeStr,alunoId:"ex1",presente:true,exemplo:true},{id:"exp2",data:hojeStr,alunoId:"ex2",presente:true,exemplo:true},{id:"exp3",data:hojeStr,alunoId:"ex3",presente:false,exemplo:true}],
+  eventos:[
+   {id:"exe1",titulo:"Aula de sexta — Galera do Passinho",data:"",hora:"19:00",local:"Centro Cultural Esther Pires Novaes, nº 1507",tipo:"Aula",obs:"Toda sexta, 19:00–20:30, gratuita. Níveis fácil, intermediário e difícil.",exemplo:true},
+   {id:"exe2",titulo:"Rebobina — Dia Municipal do Flashback",data:"",hora:"",local:"Concha Acústica de Avaré",tipo:"Evento",obs:"Evento organizado pela Galera do Passinho. Data a confirmar pela Michele.",exemplo:true}
+  ],
+  financeiro:[
+   {id:"exf1",data:hojeStr,desc:"Contribuição de aluno (exemplo)",cat:"Contribuição",tipo:"entrada",valor:30,exemplo:true},
+   {id:"exf2",data:hojeStr,desc:"Caixa de som / pilhas (exemplo)",cat:"Equipamento",tipo:"saida",valor:45,exemplo:true}
+  ],
+  mensalidades:[
+   {id:"exm1",aluno:"Maria Exemplo",mes:mes,valor:0,pago:true,exemplo:true},
+   {id:"exm2",aluno:"João Exemplo",mes:mes,valor:0,pago:false,exemplo:true}
+  ],
+  recados:[
+   {id:"exr1",titulo:"Sextou com a Galera mais animada de Avaré!",texto:"Aula gratuita toda sexta, 19:00–20:30, no Centro Cultural Esther Pires Novaes. É só chegar com tênis confortável e vontade de dançar.",exemplo:true}
+  ],
+  passinhos:[
+   {id:"expas1",nome:"Passinho básico pra aquecer (exemplo)",nivel:"Fácil",desc:"A Michele cadastra aqui os passinhos da semana pra você treinar em casa.",exemplo:true},
+   {id:"expas2",nome:"Sequência flashback (exemplo)",nivel:"Intermediário",desc:"Treino da coreografia do ensaio de sexta. A Michele atualiza quando quiser.",exemplo:true}
+  ]
+ };
+}
+function estadoPadrao(){
+ const ex=exemplos();
+ return {config:{grupo:"Galera do Passinho",lider:"Michele Silveira Dias",lider2:"Rafael Leme",cidade:"Avaré/SP",
+  local:"Centro Cultural Esther Pires Novaes, nº 1507 (antiga Guarda Mirim/Projeto Guri)",
+  horario:"Toda sexta, das 19:00 às 20:30 · gratuito",instagram:"@galera.do.passinho.oficial",whats:"",pix:""},
+  alunos:ex.alunos,presencas:ex.presencas,eventos:ex.eventos,financeiro:ex.financeiro,
+  mensalidades:ex.mensalidades,recados:ex.recados,passinhos:ex.passinhos};
+}
+/* AMOSTRA TRAVADA: sempre volta aos exemplos, nada fica salvo.
+   Liberação completa após o fechamento com o Claudio. */
+let S=estadoPadrao();
+function salvar(){/* amostra: não salva */}
+
+let tela="inicio",gestaoSec="painel",buscaAluno="",dataChamada=hoje(),mesFin=hoje().slice(0,7);
+let editandoAluno=null,editandoEvento=null,editandoFin=null;
+let deferredInstall=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstall=e;render()});
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("mostra");setTimeout(()=>t.classList.remove("mostra"),2800)}
+const TABS=[["inicio","Início","disco"],["participar","Participar","danca"],["agenda","Agenda","calendario"],["passinhos","Passinhos","tenis"],["gestao","Gestão","gestao"],["ajustes","Ajustes","ajustes"]];
+function renderTabs(){$("#tabs").innerHTML=TABS.map(t=>'<button class="tab'+(tela===t[0]?" ativa":"")+'" onclick="ir(\''+t[0]+'\')">'+ico(t[2],23)+"<span>"+t[1]+"</span></button>").join("")}
+function ir(t){tela=t;render();window.scrollTo(0,0)}
+function irGestao(sec){gestaoSec=sec;render();window.scrollTo(0,0)}
+
+function btnInstalar(){
+ return '<button class="btn ouro bloco" onclick="instalar()">'+ico("baixar")+' Instalar amostra</button><p class="sub" style="margin-top:8px">Amostra para aprovação: instala pra testar, mas os dados não ficam salvos. A versão completa, liberada, é só depois do fechamento.</p>';
+}
+async function instalar(){
+ if(deferredInstall){deferredInstall.prompt();try{await deferredInstall.userChoice}catch(e){}deferredInstall=null;render()}
+ else toast("Toque nos três pontinhos do navegador e escolha “Instalar amostra” ou “Adicionar à tela inicial”.");
+}
+function tagExemplo(x){return x&&x.exemplo?'<span class="tag exemplo">exemplo</span>':""}
+
+function telaInicio(){
+ const c=S.config,sexta=proximaSexta();
+ return `
+ <section class="card hero">
+  <div class="disco">${ico("disco",64)}</div>
+  <div class="anos">ANOS 80 · 90 · 2000</div>
+  <h2>GALERA DO PASSINHO</h2>
+  <div class="unidos">${ico("coracao")} Unidos pela Dança ${ico("musica")}</div>
+  <p class="sub">Flashback, Flash House, Ragga e Charme — o grupo de dança de Avaré criado em 06/06/2016 pela líder <b style="color:var(--ouro)">Michele Silveira Dias</b>, com Rafael Leme.</p>
+  <div style="margin-top:12px">${btnInstalar()}</div>
+ </section>
+ <section class="card">
+  <h2>${ico("tenis")} Próxima aula de sexta</h2>
+  <p><b style="color:var(--ciano);font-size:18px">${DIAS[sexta.getDay()]}, ${fmtData(sexta.toISOString().slice(0,10))} · 19:00–20:30</b></p>
+  <p class="sub">${ico("pin")} ${esc(c.local)}</p>
+  <p class="sub">${ico("estrela")} Aula gratuita · níveis fácil, intermediário e difícil · é só chegar e dançar</p>
+  <div class="acoes">
+   <button class="btn" onclick="ir('participar')">${ico("danca")} Quero participar</button>
+   <button class="btn sec" onclick="ir('agenda')">${ico("calendario")} Ver agenda</button>
+  </div>
+ </section>
+ <section class="card">
+  <h2>${ico("trofeu")} A cara da Galera</h2>
+  <p class="sub">Nome registrado no INPI, grupo homenageado na Câmara de Avaré em 2024 e organizador do <b>Rebobina — Dia Municipal do Flashback</b>, na Concha Acústica. A Michele também dá aulas particulares de flashback e ritmos.</p>
+  <p class="sub">${ico("instagram")} Instagram oficial: <b style="color:var(--ciano)">${esc(c.instagram)}</b></p>
+  <div class="grade" style="margin-top:10px">
+   <div class="numero"><b>2016</b><span>desde 06/06/2016</span></div>
+   <div class="numero"><b>Sexta</b><span>19:00–20:30 · grátis</span></div>
+   <div class="numero"><b>3</b><span>níveis de aula</span></div>
+   <div class="numero"><b>${S.alunos.length}</b><span>alunos na amostra</span></div>
+  </div>
+ </section>
+ <section class="card">
+  <h2>${ico("recado")} Recados da Michele</h2>
+  ${S.recados.length?S.recados.map(r=>'<div class="item"><b>'+esc(r.titulo)+'</b>'+tagExemplo(r)+'<p class="sub">'+esc(r.texto)+'</p></div>').join(""):'<p class="sub">Nenhum recado ainda.</p>'}
+  <div class="acoes"><button class="btn sec" onclick="ir('passinhos')">${ico("musica")} Treinar passinhos em casa</button></div>
+ </section>
+ <p class="rodape">Galera do Passinho · Unidos pela Dança · Avaré/SP<br>App amostra feito para aprovação da Michele.</p>`;
+}
+
+function telaParticipar(){
+ const c=S.config;
+ return `
+ <section class="card hero">
+  <div class="disco">${ico("danca",56)}</div>
+  <h2>QUERO PARTICIPAR</h2>
+  <p class="sub">Vem dançar com a Galera! Aula gratuita toda sexta, 19:00–20:30, no Centro Cultural Esther Pires Novaes. Preenche aqui que a Michele recebe seu nome.</p>
+ </section>
+ <section class="card">
+  <h2>${ico("lista")} Inscrição</h2>
+  <label>Seu nome</label><input id="i-nome" placeholder="Nome completo">
+  <label>Seu WhatsApp (com DDD)</label><input id="i-whats" inputmode="tel" placeholder="(14) 9....">
+  <div class="duas">
+   <div><label>Nível</label><select id="i-nivel"><option>Fácil</option><option>Intermediário</option><option>Difícil</option><option>Não sei ainda</option></select></div>
+   <div><label>Bairro</label><input id="i-bairro" placeholder="Seu bairro"></div>
+  </div>
+  <label>Recado pra Michele (opcional)</label><textarea id="i-obs" placeholder="Ex.: vou levar minha irmã junto"></textarea>
+  <div class="acoes"><button class="btn bloco" onclick="enviarInscricao()">${ico("whats")} Enviar inscrição</button></div>
+  <p class="sub" style="margin-top:8px">Nesta amostra, o envio mostra só a prévia da mensagem. Na versão liberada, ela chega direto no WhatsApp da Michele${c.whats?"":" (número cadastrado por ela em Ajustes)"}.</p>
+ </section>
+ <section class="card">
+  <h2>${ico("pin")} Onde e quando</h2>
+  <p class="sub">${ico("calendario")} ${esc(c.horario)}</p>
+  <p class="sub">${ico("pin")} ${esc(c.local)} · ${esc(c.cidade)}</p>
+  <p class="sub">${ico("instagram")} ${esc(c.instagram)}</p>
+ </section>`;
+}
+function enviarInscricao(){
+ const nome=$("#i-nome").value.trim();
+ if(!nome){toast("Preencha seu nome pra Michele te conhecer.");return}
+ const linhas=["Olá, Michele! Quero participar da Galera do Passinho.","",
+  "Nome: "+nome,
+  $("#i-whats").value.trim()?"Meu WhatsApp: "+$("#i-whats").value.trim():"",
+  "Nível: "+$("#i-nivel").value,
+  $("#i-bairro").value.trim()?"Bairro: "+$("#i-bairro").value.trim():"",
+  $("#i-obs").value.trim()?"Recado: "+$("#i-obs").value.trim():"",
+  "Vou na aula de sexta, 19:00–20:30, no Centro Cultural Esther Pires Novaes."].filter(Boolean);
+ alert("AMOSTRA — é assim que a inscrição chegaria no WhatsApp da Michele:\n\n"+linhas.join("\n")+"\n\nNa versão liberada, esse botão abre o WhatsApp com a mensagem prontinha.");
+}
+
+function telaAgenda(){
+ const evs=[...S.eventos].sort((a,b)=>(a.data||"9999").localeCompare(b.data||"9999"));
+ return `
+ <section class="card">
+  <h2>${ico("calendario")} Agenda da Galera</h2>
+  <p class="sub">Aulas de sexta, apresentações, workshops e o Rebobina. A Michele atualiza tudo na área de gestão.</p>
+  ${evs.length?evs.map(e=>`<div class="item"><b>${esc(e.titulo)}</b>${tagExemplo(e)}<span class="tag">${esc(e.tipo)}</span>
+   <p class="sub">${e.data?ico("calendario")+" "+fmtData(e.data)+(e.hora?" às "+esc(e.hora):""):ico("relogio")+" "+esc(e.hora||"Data a confirmar")}</p>
+   <p class="sub">${ico("pin")} ${esc(e.local)}</p>
+   ${e.obs?'<p class="sub">'+esc(e.obs)+'</p>':""}</div>`).join(""):'<p class="sub">Nenhum evento cadastrado ainda.</p>'}
+ </section>
+ <section class="card">
+  <h2>${ico("camera")} Galeria e recados</h2>
+  <p class="sub">As fotos e vídeos das apresentações ficam no Instagram oficial ${esc(S.config.instagram)}. Na versão liberada, a Michele posta os recados do grupo aqui dentro do app.</p>
+  ${S.recados.map(r=>'<div class="item"><b>'+esc(r.titulo)+'</b>'+tagExemplo(r)+'<p class="sub">'+esc(r.texto)+'</p></div>').join("")}
+ </section>`;
+}
+
+function telaPassinhos(){
+ return `
+ <section class="card hero">
+  <div class="disco">${ico("tenis",56)}</div>
+  <h2>PASSINHOS PRA TREINAR</h2>
+  <p class="sub">Treina em casa durante a semana e chega na sexta voando. A Michele cadastra os passinhos e as coreografias do grupo aqui.</p>
+ </section>
+ <section class="card">
+  ${S.passinhos.length?S.passinhos.map(p=>`<div class="item"><b>${esc(p.nome)}</b>${tagExemplo(p)}<span class="tag">${esc(p.nivel)}</span><p class="sub">${esc(p.desc)}</p>
+   <div class="acoes"><button class="btn sec pequeno" onclick="toast('Na versão liberada, aqui abre o vídeo do passinho pra treinar junto.')">${ico("musica")} Treinar agora</button></div></div>`).join(""):'<p class="sub">Nenhum passinho cadastrado ainda.</p>'}
+ </section>
+ <section class="card">
+  <h2>${ico("estrela")} Níveis da Galera</h2>
+  <p class="sub"><b style="color:var(--verde)">Fácil</b> — pra quem tá começando, sem vergonha.</p>
+  <p class="sub"><b style="color:var(--ciano)">Intermediário</b> — já pega a sequência e acompanha o grupo.</p>
+  <p class="sub"><b style="color:var(--ouro)">Difícil</b> — coreografia completa, pra apresentação.</p>
+ </section>`;
+}
+
+/* ---------- GESTÃO DA MICHELE ---------- */
+function subnavGestao(){
+ const secs=[["painel","Painel","gestao"],["alunos","Alunos","pessoas"],["chamada","Chamada","lista"],["eventos","Agenda","calendario"],["financeiro","Financeiro","carteira"],["mensalidades","Contribuições","coracao"],["relatorios","Relatórios","relatorio"]];
+ return '<div class="subnav">'+secs.map(s=>'<button class="'+(gestaoSec===s[0]?"ativa":"")+'" onclick="irGestao(\''+s[0]+'\')">'+ico(s[2],16)+s[1]+'</button>').join("")+'</div>';
+}
+function telaGestao(){
+ const corpo={painel:gPainel,alunos:gAlunos,chamada:gChamada,eventos:gEventos,financeiro:gFinanceiro,mensalidades:gMensalidades,relatorios:gRelatorios}[gestaoSec]||gPainel;
+ return `<section class="card"><h2>${ico("gestao")} Gestão da Michele</h2>
+ <p class="sub">Área da dona do grupo: alunos, chamada de sexta, agenda, financeiro, contribuições e relatórios — tudo num lugar só.</p>
+ ${subnavGestao()}</section>`+corpo();
+}
+function gPainel(){
+ const mes=hoje().slice(0,7);
+ const fin=S.financeiro.filter(f=>f.data.slice(0,7)===mes);
+ const ent=fin.filter(f=>f.tipo==="entrada").reduce((a,f)=>a+f.valor,0);
+ const sai=fin.filter(f=>f.tipo==="saida").reduce((a,f)=>a+f.valor,0);
+ const presHoje=S.presencas.filter(p=>p.data===hoje()&&p.presente).length;
+ const pend=S.mensalidades.filter(m=>m.mes===mes&&!m.pago).length;
+ return `<section class="card"><h2>${ico("disco")} Painel da Galera</h2>
+ <div class="grade">
+  <div class="numero"><b>${S.alunos.length}</b><span>alunos cadastrados</span></div>
+  <div class="numero"><b>${presHoje}</b><span>presenças hoje</span></div>
+  <div class="numero"><b>${moeda(ent-sai)}</b><span>saldo do mês</span></div>
+  <div class="numero"><b>${pend}</b><span>contribuições pendentes</span></div>
+ </div>
+ <div class="acoes">
+  <button class="btn" onclick="irGestao('chamada')">${ico("lista")} Fazer chamada</button>
+  <button class="btn sec" onclick="irGestao('alunos')">${ico("pessoas")} Alunos</button>
+  <button class="btn sec" onclick="irGestao('financeiro')">${ico("carteira")} Financeiro</button>
+ </div></section>`;
+}
+function gAlunos(){
+ const lista=S.alunos.filter(a=>a.nome.toLowerCase().includes(buscaAluno.toLowerCase()));
+ const ed=editandoAluno?S.alunos.find(a=>a.id===editandoAluno):null;
+ return `<section class="card"><h2>${ico("pessoas")} Alunos da Galera</h2>
+ <label>Buscar aluno</label><input value="${esc(buscaAluno)}" oninput="buscaAluno=this.value;render();const i=this;i.focus();i.setSelectionRange(i.value.length,i.value.length)" placeholder="Nome do aluno">
+ <div style="margin-top:12px">${lista.length?lista.map(a=>`<div class="item"><b>${esc(a.nome)}</b>${tagExemplo(a)}<span class="tag">${esc(a.nivel)}</span>
+  <p class="sub">${a.whats?ico("whats")+" "+esc(a.whats):"WhatsApp não cadastrado"}${a.bairro?" · "+ico("pin")+" "+esc(a.bairro):""}</p>
+  ${a.obs?'<p class="sub">'+esc(a.obs)+'</p>':""}
+  <div class="acoes">
+   <button class="btn sec pequeno" onclick="editarAluno('${a.id}')">${ico("lapis",15)} Editar</button>
+   <button class="btn perigo pequeno" onclick="excluirAluno('${a.id}')">${ico("lixo",15)} Excluir</button>
+  </div></div>`).join(""):'<p class="sub">Nenhum aluno encontrado.</p>'}</div></section>
+ <section class="card"><h2>${ico(ed?"lapis":"mais")} ${ed?"Editar aluno":"Cadastrar aluno"}</h2>
+  <label>Nome</label><input id="al-nome" value="${esc(ed?ed.nome:"")}" placeholder="Nome do aluno">
+  <label>WhatsApp (com DDD)</label><input id="al-whats" inputmode="tel" value="${esc(ed?ed.whats:"")}" placeholder="(14) 9....">
+  <div class="duas"><div><label>Nível</label><select id="al-nivel">${["Fácil","Intermediário","Difícil"].map(n=>'<option'+(ed&&ed.nivel===n?" selected":"")+'>'+n+'</option>').join("")}</select></div>
+  <div><label>Bairro</label><input id="al-bairro" value="${esc(ed?ed.bairro:"")}"></div></div>
+  <label>Observações</label><input id="al-obs" value="${esc(ed?ed.obs:"")}">
+  <div class="acoes"><button class="btn" onclick="salvarAluno()">${ico("check")} ${ed?"Salvar alterações":"Cadastrar aluno"}</button>
+  ${ed?'<button class="btn sec" onclick="editandoAluno=null;render()">Cancelar</button>':""}</div></section>`;
+}
+function editarAluno(id){editandoAluno=id;render();window.scrollTo(0,document.body.scrollHeight)}
+function salvarAluno(){
+ const nome=$("#al-nome").value.trim();if(!nome){toast("Informe o nome do aluno.");return}
+ const dados={nome,whats:$("#al-whats").value.trim(),nivel:$("#al-nivel").value,bairro:$("#al-bairro").value.trim(),obs:$("#al-obs").value.trim()};
+ if(editandoAluno){Object.assign(S.alunos.find(a=>a.id===editandoAluno),dados);editandoAluno=null;toast("Aluno atualizado.")}
+ else{S.alunos.push({id:uid(),...dados});toast("Aluno cadastrado na Galera!")}
+ salvar();render();
+}
+function excluirAluno(id){
+ const a=S.alunos.find(x=>x.id===id);if(!a||!confirm("Excluir o aluno “"+a.nome+"”?"))return;
+ S.alunos=S.alunos.filter(x=>x.id!==id);S.presencas=S.presencas.filter(p=>p.alunoId!==id);
+ salvar();render();toast("Aluno excluído.");
+}
+function gChamada(){
+ const pres=S.presencas.filter(p=>p.data===dataChamada);
+ const presentes=pres.filter(p=>p.presente).length;
+ return `<section class="card"><h2>${ico("lista")} Chamada da aula</h2>
+ <label>Data da aula</label><input type="date" value="${dataChamada}" onchange="dataChamada=this.value;render()">
+ <p class="sub" style="margin-top:8px"><b style="color:var(--ciano)">${presentes} presente(s)</b> de ${S.alunos.length} aluno(s) em ${fmtData(dataChamada)}.</p>
+ <div style="margin-top:10px">${S.alunos.length?S.alunos.map(a=>{
+   const p=pres.find(x=>x.alunoId===a.id);const on=p&&p.presente;
+   return `<div class="item"><b>${esc(a.nome)}</b>${tagExemplo(a)}<span class="tag">${esc(a.nivel)}</span>
+   <div class="acoes"><button class="btn ${on?"verde":"sec"} pequeno" onclick="alternarPresenca('${a.id}')">${ico("check",15)} ${on?"Presente":"Marcar presença"}</button></div></div>`;
+ }).join(""):'<p class="sub">Cadastre alunos primeiro, na aba Alunos.</p>'}</div></section>`;
+}
+function alternarPresenca(alunoId){
+ let p=S.presencas.find(x=>x.data===dataChamada&&x.alunoId===alunoId);
+ if(p)p.presente=!p.presente;else S.presencas.push({id:uid(),data:dataChamada,alunoId,presente:true});
+ salvar();render();
+}
+function gEventos(){
+ const ed=editandoEvento?S.eventos.find(e=>e.id===editandoEvento):null;
+ return `<section class="card"><h2>${ico("calendario")} Agenda de aulas e apresentações</h2>
+ ${S.eventos.length?S.eventos.map(e=>`<div class="item"><b>${esc(e.titulo)}</b>${tagExemplo(e)}<span class="tag">${esc(e.tipo)}</span>
+  <p class="sub">${e.data?fmtData(e.data)+(e.hora?" às "+esc(e.hora):""):esc(e.hora||"Data a confirmar")} · ${esc(e.local)}</p>
+  <div class="acoes"><button class="btn sec pequeno" onclick="editarEvento('${e.id}')">${ico("lapis",15)} Editar</button>
+  <button class="btn perigo pequeno" onclick="excluirEvento('${e.id}')">${ico("lixo",15)} Excluir</button></div></div>`).join(""):'<p class="sub">Nenhum evento cadastrado.</p>'}</section>
+ <section class="card"><h2>${ico(ed?"lapis":"mais")} ${ed?"Editar evento":"Novo evento"}</h2>
+  <label>Título</label><input id="ev-titulo" value="${esc(ed?ed.titulo:"")}" placeholder="Ex.: Apresentação na Concha Acústica">
+  <div class="duas"><div><label>Data</label><input id="ev-data" type="date" value="${esc(ed?ed.data:"")}"></div>
+  <div><label>Hora</label><input id="ev-hora" value="${esc(ed?ed.hora:"")}" placeholder="19:00"></div></div>
+  <div class="duas"><div><label>Tipo</label><select id="ev-tipo">${["Aula","Apresentação","Evento","Workshop"].map(t=>'<option'+(ed&&ed.tipo===t?" selected":"")+'>'+t+'</option>').join("")}</select></div>
+  <div><label>Local</label><input id="ev-local" value="${esc(ed?ed.local:"")}"></div></div>
+  <label>Observações</label><input id="ev-obs" value="${esc(ed?ed.obs:"")}">
+  <div class="acoes"><button class="btn" onclick="salvarEvento()">${ico("check")} ${ed?"Salvar alterações":"Adicionar à agenda"}</button>
+  ${ed?'<button class="btn sec" onclick="editandoEvento=null;render()">Cancelar</button>':""}</div></section>`;
+}
+function editarEvento(id){editandoEvento=id;render();window.scrollTo(0,document.body.scrollHeight)}
+function salvarEvento(){
+ const titulo=$("#ev-titulo").value.trim();if(!titulo){toast("Informe o título do evento.");return}
+ const dados={titulo,data:$("#ev-data").value,hora:$("#ev-hora").value.trim(),tipo:$("#ev-tipo").value,local:$("#ev-local").value.trim(),obs:$("#ev-obs").value.trim()};
+ if(editandoEvento){Object.assign(S.eventos.find(e=>e.id===editandoEvento),dados);editandoEvento=null;toast("Evento atualizado.")}
+ else{S.eventos.push({id:uid(),...dados});toast("Evento na agenda da Galera!")}
+ salvar();render();
+}
+function excluirEvento(id){
+ const e=S.eventos.find(x=>x.id===id);if(!e||!confirm("Excluir “"+e.titulo+"”?"))return;
+ S.eventos=S.eventos.filter(x=>x.id!==id);salvar();render();toast("Evento excluído.");
+}
+function gFinanceiro(){
+ const lista=S.financeiro.filter(f=>f.data.slice(0,7)===mesFin).sort((a,b)=>b.data.localeCompare(a.data));
+ const ent=lista.filter(f=>f.tipo==="entrada").reduce((a,f)=>a+f.valor,0);
+ const sai=lista.filter(f=>f.tipo==="saida").reduce((a,f)=>a+f.valor,0);
+ const ed=editandoFin?S.financeiro.find(f=>f.id===editandoFin):null;
+ return `<section class="card"><h2>${ico("carteira")} Financeiro do grupo</h2>
+ <label>Mês</label><input type="month" value="${mesFin}" onchange="mesFin=this.value;render()">
+ <div class="grade" style="margin-top:12px">
+  <div class="numero"><b class="pos">${moeda(ent)}</b><span>entradas</span></div>
+  <div class="numero"><b class="neg">${moeda(sai)}</b><span>saídas</span></div>
+  <div class="numero"><b>${moeda(ent-sai)}</b><span>saldo do mês</span></div>
+  <div class="numero"><b>${lista.length}</b><span>lançamentos</span></div>
+ </div>
+ <div style="margin-top:12px">${lista.length?lista.map(f=>`<div class="item"><b>${esc(f.desc)}</b>${tagExemplo(f)}
+  <p class="sub">${fmtData(f.data)} · ${esc(f.cat)} · <span class="${f.tipo==="entrada"?"pos":"neg"}">${f.tipo==="entrada"?"+":"−"} ${moeda(f.valor)}</span></p>
+  <div class="acoes"><button class="btn sec pequeno" onclick="editarFin('${f.id}')">${ico("lapis",15)} Editar</button>
+  <button class="btn perigo pequeno" onclick="excluirFin('${f.id}')">${ico("lixo",15)} Excluir</button></div></div>`).join(""):'<p class="sub">Nenhum lançamento neste mês.</p>'}</div></section>
+ <section class="card"><h2>${ico(ed?"lapis":"mais")} ${ed?"Editar lançamento":"Novo lançamento"}</h2>
+  <label>Descrição</label><input id="fi-desc" value="${esc(ed?ed.desc:"")}" placeholder="Ex.: contribuição, figurino, som">
+  <div class="duas"><div><label>Valor (R$)</label><input id="fi-valor" inputmode="decimal" value="${esc(ed?String(ed.valor).replace(".",","):"")}" placeholder="0,00"></div>
+  <div><label>Data</label><input id="fi-data" type="date" value="${esc(ed?ed.data:hoje())}"></div></div>
+  <div class="duas"><div><label>Tipo</label><select id="fi-tipo"><option value="entrada"${ed&&ed.tipo==="entrada"?" selected":""}>Entrada</option><option value="saida"${ed&&ed.tipo==="saida"?" selected":""}>Saída</option></select></div>
+  <div><label>Categoria</label><input id="fi-cat" value="${esc(ed?ed.cat:"")}" placeholder="Contribuição, figurino, transporte…"></div></div>
+  <div class="acoes"><button class="btn" onclick="salvarFin()">${ico("check")} ${ed?"Salvar alterações":"Lançar"}</button>
+  ${ed?'<button class="btn sec" onclick="editandoFin=null;render()">Cancelar</button>':""}</div></section>`;
+}
+function editarFin(id){editandoFin=id;render();window.scrollTo(0,document.body.scrollHeight)}
+function salvarFin(){
+ const desc=$("#fi-desc").value.trim(),valor=num($("#fi-valor").value);
+ if(!desc||valor<=0){toast("Informe descrição e valor.");return}
+ const dados={desc,valor,data:$("#fi-data").value||hoje(),tipo:$("#fi-tipo").value,cat:$("#fi-cat").value.trim()||"Geral"};
+ if(editandoFin){Object.assign(S.financeiro.find(f=>f.id===editandoFin),dados);editandoFin=null;toast("Lançamento atualizado.")}
+ else{S.financeiro.push({id:uid(),...dados});toast("Lançamento salvo.")}
+ salvar();render();
+}
+function excluirFin(id){
+ const f=S.financeiro.find(x=>x.id===id);if(!f||!confirm("Excluir “"+f.desc+"”?"))return;
+ S.financeiro=S.financeiro.filter(x=>x.id!==id);salvar();render();toast("Lançamento excluído.");
+}
+function gMensalidades(){
+ const mes=hoje().slice(0,7);
+ const lista=S.mensalidades.filter(m=>m.mes===mes);
+ return `<section class="card"><h2>${ico("coracao")} Contribuições do mês</h2>
+ <p class="sub">As aulas de sexta são gratuitas. Aqui a Michele controla contribuições voluntárias, rifa, figurino ou o que o grupo combinar — valor livre, ela define.</p>
+ <div style="margin-top:10px">${lista.length?lista.map(m=>`<div class="item"><b>${esc(m.aluno)}</b>${tagExemplo(m)}
+  <span class="tag ${m.pago?"pago":"pendente"}">${m.pago?"pago":"pendente"}</span>
+  <p class="sub">${m.valor>0?moeda(m.valor):"Valor a definir"} · ${esc(m.mes)}</p>
+  <div class="acoes"><button class="btn ${m.pago?"sec":"verde"} pequeno" onclick="alternarMensalidade('${m.id}')">${ico("check",15)} ${m.pago?"Marcar pendente":"Marcar pago"}</button></div></div>`).join(""):'<p class="sub">Nenhuma contribuição neste mês.</p>'}</div></section>
+ <section class="card"><h2>${ico("mais")} Nova contribuição</h2>
+  <label>Aluno</label><input id="me-aluno" placeholder="Nome do aluno">
+  <label>Valor (R$) — opcional</label><input id="me-valor" inputmode="decimal" placeholder="0,00">
+  <div class="acoes"><button class="btn" onclick="salvarMensalidade()">${ico("check")} Adicionar</button></div></section>`;
+}
+function alternarMensalidade(id){const m=S.mensalidades.find(x=>x.id===id);if(m)m.pago=!m.pago;salvar();render()}
+function salvarMensalidade(){
+ const aluno=$("#me-aluno").value.trim();if(!aluno){toast("Informe o aluno.");return}
+ S.mensalidades.push({id:uid(),aluno,mes:hoje().slice(0,7),valor:num($("#me-valor").value),pago:false});
+ salvar();render();toast("Contribuição adicionada.");
+}
+function gRelatorios(){
+ const porNivel=["Fácil","Intermediário","Difícil"].map(n=>[n,S.alunos.filter(a=>a.nivel===n).length]);
+ const presPorAluno=S.alunos.map(a=>[a.nome,S.presencas.filter(p=>p.alunoId===a.id&&p.presente).length]).sort((a,b)=>b[1]-a[1]);
+ const meses=[...new Set(S.financeiro.map(f=>f.data.slice(0,7)))].sort().reverse();
+ return `<section class="card"><h2>${ico("relatorio")} Relatórios da Galera</h2>
+ <h3>${ico("pessoas")} Alunos por nível</h3>
+ ${porNivel.map(([n,q])=>'<div class="item"><b>'+n+'</b><p class="sub">'+q+' aluno(s)</p></div>').join("")}
+ <h3>${ico("lista")} Presenças por aluno</h3>
+ ${presPorAluno.length?presPorAluno.map(([n,q])=>'<div class="item"><b>'+esc(n)+'</b><p class="sub">'+q+' presença(s) registrada(s)</p></div>').join(""):'<p class="sub">Sem alunos ainda.</p>'}
+ <h3>${ico("carteira")} Financeiro por mês</h3>
+ ${meses.length?meses.map(m=>{
+   const fs=S.financeiro.filter(f=>f.data.slice(0,7)===m);
+   const e=fs.filter(f=>f.tipo==="entrada").reduce((a,f)=>a+f.valor,0);
+   const s=fs.filter(f=>f.tipo==="saida").reduce((a,f)=>a+f.valor,0);
+   return '<div class="item"><b>'+m+'</b><p class="sub">Entradas <span class="pos">'+moeda(e)+'</span> · Saídas <span class="neg">'+moeda(s)+'</span> · Saldo <b>'+moeda(e-s)+'</b></p></div>';
+ }).join(""):'<p class="sub">Sem lançamentos ainda.</p>'}
+ <div class="acoes"><button class="btn sec" onclick="resumoWhats()">${ico("whats")} Resumo pra compartilhar</button></div></section>`;
+}
+function resumoWhats(){
+ const mes=hoje().slice(0,7);
+ const fs=S.financeiro.filter(f=>f.data.slice(0,7)===mes);
+ const e=fs.filter(f=>f.tipo==="entrada").reduce((a,f)=>a+f.valor,0);
+ const s=fs.filter(f=>f.tipo==="saida").reduce((a,f)=>a+f.valor,0);
+ alert("AMOSTRA — resumo do mês da Galera do Passinho:\n\nAlunos: "+S.alunos.length+"\nEntradas: "+moeda(e)+"\nSaídas: "+moeda(s)+"\nSaldo: "+moeda(e-s)+"\n\nNa versão liberada, esse resumo vai direto pro WhatsApp.");
+}
+
+function telaAjustes(){
+ const c=S.config;
+ const temExemplo=S.alunos.some(x=>x.exemplo)||S.eventos.some(x=>x.exemplo);
+ return `
+ <section class="card">
+  <h2>${ico("ajustes")} Ajustes do grupo</h2>
+  <p class="sub">Dados reais da Galera do Passinho. WhatsApp e Pix ficam vazios até a Michele preencher — nada inventado.</p>
+  <label>Nome do grupo</label><input id="a-grupo" value="${esc(c.grupo)}">
+  <label>Líder / criadora</label><input id="a-lider" value="${esc(c.lider)}">
+  <label>Também lidera</label><input id="a-lider2" value="${esc(c.lider2)}">
+  <label>Local das aulas</label><input id="a-local" value="${esc(c.local)}">
+  <label>Horário</label><input id="a-horario" value="${esc(c.horario)}">
+  <label>Instagram oficial</label><input id="a-instagram" value="${esc(c.instagram)}">
+  <div class="duas"><div><label>WhatsApp da Michele — preencher</label><input id="a-whats" inputmode="tel" value="${esc(c.whats)}" placeholder="(14) 9...."></div>
+  <div><label>Chave Pix — preencher</label><input id="a-pix" value="${esc(c.pix)}" placeholder="Sua chave Pix"></div></div>
+  <div class="acoes"><button class="btn" onclick="salvarAjustes()">${ico("check")} Salvar ajustes</button></div>
+ </section>
+ <section class="card">
+  <h2>${ico("baixar")} Instalar e backup</h2>
+  ${btnInstalar()}
+  <h3>${ico("relatorio")} Backup dos dados</h3>
+  <p class="sub">Na versão liberada, os dados ficam salvos neste celular. Faça backup de vez em quando e guarde o arquivo.</p>
+  <div class="acoes">
+   <button class="btn sec" onclick="exportarBackup()">${ico("baixar")} Exportar backup</button>
+   <label class="btn sec" style="margin:0;cursor:pointer">${ico("mais")} Importar backup<input type="file" accept=".json,application/json" class="oculto" onchange="importarBackup(this)"></label>
+  </div>
+  ${temExemplo?'<h3>'+ico("lixo")+' Registros de exemplo</h3><p class="sub">Esta amostra vem com alunos e eventos marcados como “exemplo”. Na versão liberada, apague tudo de uma vez quando começar a usar de verdade.</p><button class="btn perigo bloco" onclick="apagarExemplos()">'+ico("lixo")+' Apagar todos os exemplos</button>':""}
+ </section>`;
+}
+function salvarAjustes(){
+ Object.assign(S.config,{grupo:$("#a-grupo").value.trim()||"Galera do Passinho",lider:$("#a-lider").value.trim(),lider2:$("#a-lider2").value.trim(),local:$("#a-local").value.trim(),horario:$("#a-horario").value.trim(),instagram:$("#a-instagram").value.trim(),whats:$("#a-whats").value.trim(),pix:$("#a-pix").value.trim()});
+ salvar();render();toast("Ajustes salvos.");
+}
+function apagarExemplos(){
+ if(!confirm("Apagar todos os registros de exemplo?"))return;
+ S.alunos=S.alunos.filter(x=>!x.exemplo);
+ S.presencas=S.presencas.filter(x=>!x.exemplo);
+ S.eventos=S.eventos.filter(x=>!x.exemplo);
+ S.financeiro=S.financeiro.filter(x=>!x.exemplo);
+ S.mensalidades=S.mensalidades.filter(x=>!x.exemplo);
+ S.recados=S.recados.filter(x=>!x.exemplo);
+ S.passinhos=S.passinhos.filter(x=>!x.exemplo);
+ salvar();render();toast("Exemplos apagados. App limpo pra usar de verdade.");
+}
+function exportarBackup(){
+ const blob=new Blob([JSON.stringify(S,null,2)],{type:"application/json"});
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="galera-do-passinho-backup-"+hoje()+".json";a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),2000);toast("Backup exportado.");
+}
+function importarBackup(input){
+ const arq=input.files&&input.files[0];if(!arq)return;
+ const leitor=new FileReader();
+ leitor.onload=()=>{try{const dados=JSON.parse(leitor.result);if(!dados.config||!Array.isArray(dados.alunos))throw new Error("formato");S=dados;salvar();render();toast("Backup importado com sucesso!")}catch(e){toast("Arquivo inválido. Escolha um backup da Galera do Passinho.")}};
+ leitor.readAsText(arq);
+}
+function render(){
+ renderTabs();
+ const telas={inicio:telaInicio,participar:telaParticipar,agenda:telaAgenda,passinhos:telaPassinhos,gestao:telaGestao,ajustes:telaAjustes};
+ try{$("#app").innerHTML='<div class="aviso">'+ico("escudo")+' <b>Amostra para aprovação:</b> pode mexer em tudo e testar. Nesta amostra os dados não ficam salvos e a inscrição é só demonstração. A liberação completa é feita após o fechamento com o Claudio.</div>'+(telas[tela]||telaInicio)()}
+ catch(e){$("#app").innerHTML='<section class="card"><h2>Algo deu errado</h2><p class="sub">Toque para tentar de novo.</p><button class="btn bloco" onclick="render()">Tentar de novo</button></section>'}
+}
+render();
+if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+</script>
+</body>
+</html>
